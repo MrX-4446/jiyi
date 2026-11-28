@@ -158,6 +158,11 @@
       "sha256": "499a2f589ba8681ccb99bdfd788dafffbcb22789086cdcb634c41836b246e009"
     },
     {
+      "bytes": 769,
+      "path": "archive/恋爱/2026-09-20 14-21-02 那件事的账2026-09-20 晚加码_2a398c4ee00f.md",
+      "sha256": "88647bd6195909a82baafd2a385c69befd0b800062372e812719ba787870fb56"
+    },
+    {
       "bytes": 1204,
       "path": "archive/情绪/2026-09-16 15-24-18 情绪轩在网吧被陌生人凶吓2026-09-16晚_6c0e0b2aa035.md",
       "sha256": "6153602e2d35eea19090ea63f4a7eaed99524063abdcaea2e5556c993c6024e5"
@@ -498,11 +503,6 @@
       "sha256": "e288c1b32f34a3874a227a73165b6c4385d0b7ab46f988b55bc2099ca55f9bed"
     },
     {
-      "bytes": 768,
-      "path": "dynamic/恋爱/2026-09-20 14-21-02 那件事的账2026-09-20 晚加码_2a398c4ee00f.md",
-      "sha256": "b2159b3878fa7dce5147a00b33f9de7e4cc6cb5df37e2cf1463e577011999ed2"
-    },
-    {
       "bytes": 914,
       "path": "dynamic/恋爱/2026-09-23 11-44-18 给轩的第一封信邮件_e1ea0c4c9bbb.md",
       "sha256": "3ea1803124bacbb0200893669c826457b2739438ece9fcfe20a9b01a911c0eb4"
@@ -703,11 +703,11 @@
       "sha256": "360cfffbe7b6b4365485d5c1d459f815f1366c3155db34fd70fc834ac77e7298"
     }
   ],
-  "generated_at": "2026-11-28T05:07:16+00:00",
+  "generated_at": "2026-11-28T17:07:22+00:00",
   "path_prefix": "ombre",
   "repo": "MrX-4446/jiyi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 420220
+  "total_bytes": 420221
 }
