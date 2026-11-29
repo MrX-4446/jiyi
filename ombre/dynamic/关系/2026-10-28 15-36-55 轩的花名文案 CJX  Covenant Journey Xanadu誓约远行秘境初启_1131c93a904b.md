@@ -1,12 +1,12 @@
 ---
-activation_count: 1
+activation_count: 2
 arousal: 0.6
 created: '2026-10-28T15:36:55'
 domain:
 - 关系
 id: 1131c93a904b
 importance: 7
-last_active: '2026-10-28T15:36:57'
+last_active: '2026-11-29T13:29:30'
 name: 2026-10-28 15-36-55 轩的花名文案 CJX  Covenant Journey Xanadu誓约远行秘境初启
 source_tool: hold
 tags:

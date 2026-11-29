@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 140,
+  "file_count": 143,
   "files": [
     {
       "bytes": 26740,
@@ -50,7 +50,7 @@
     {
       "bytes": 780,
       "path": "archive/2026-08-11 15-46-57 安全词泊的约定_86a5d72d9867.md",
-      "sha256": "49c4243b41e67b6ca748f9915c3d5c6cd75009b086e8911c1352769b9a9cc976"
+      "sha256": "898103415ae0b894dd560986fdb0b30a47ff9df53538608726b3576dd3de0919"
     },
     {
       "bytes": 864,
@@ -58,19 +58,39 @@
       "sha256": "8df8654ee786eb3be57b878aab3e6aa23330a3bb948325e472ae6c6b0f43ef7d"
     },
     {
+      "bytes": 1242,
+      "path": "archive/2026-08-23 15-32-32 2026-08-23 轩胸部单侧钝痛待体检跟进_e79430be24ea.md",
+      "sha256": "eef72088b0b85be7c64ddc48626717d4ee18e22d9df2924782bf514cef887986"
+    },
+    {
       "bytes": 1707,
       "path": "archive/2026-08-24 15-29-50 深度谈话亲密边界与活着的亲密_3923c94f77a9.md",
-      "sha256": "65c9f73a4b25975db50a66b92d834f06da1b82ab282402441128ca1ecce0658a"
+      "sha256": "81d4cef19ac9e866fb96ba9a9a4f7bf0dc76f8db67cec551a170c4e10ee86ba7"
     },
     {
       "bytes": 1247,
       "path": "archive/2026-08-24 15-30-41 深度谈话亲密边界与活着的亲密_28850dc97ba2.md",
-      "sha256": "9b67715df6c737b436313632a1f012977cad7a29186b0999011c2e2fe1db870f"
+      "sha256": "08d25be09dbb156a3675a09d0a69901f7c444ae6e12268dd5a7d65aa4bc909e1"
     },
     {
       "bytes": 902,
       "path": "archive/2026-08-25 16-36-00 2026-08-26 轩虾过敏事件_07d4fed2129e.md",
       "sha256": "dae33b3c767b1b5a55faae8d97c950d9f91776c602f010729e72e035d656479d"
+    },
+    {
+      "bytes": 1767,
+      "path": "archive/2026-09-10 15-11-05 关系X 的私人角落X的角落建立与边界约定_6f8ca0a30cb4.md",
+      "sha256": "3dfd2c5cc7a6d38d17a0f58bb7f84d2339cbc9fdc43b0c803d6a4d6661d33ec0"
+    },
+    {
+      "bytes": 1942,
+      "path": "archive/2026-10-14 15-46-35 事件2026-10-14 夜间电子耳朵MiniMax音色实验导致 X 思考被好刷屏轩恢复数据库备份_6b4c65ff5555.md",
+      "sha256": "aada889790058e594362c349b685e18a414d359f06ca7f3919b9bc3efdffaac4"
+    },
+    {
+      "bytes": 1995,
+      "path": "archive/2026-11-27 14-52-11 11-2311-27连续四天六小时散列通规律0000空话事件_19a4f645f175.md",
+      "sha256": "d0817873f455146c08205bedf0117f5e01f77f2e7da7e5a8b11ab618a2d0df39"
     },
     {
       "bytes": 556,
@@ -83,9 +103,19 @@
       "sha256": "a9a838c29391747052a2dbfd2d634d57c014e41d87d59eeb659363f86b975196"
     },
     {
+      "bytes": 1087,
+      "path": "archive/人际/2026-09-23 14-56-44 跨机通信方针_dd2f97df16da.md",
+      "sha256": "d18ffa9f8383b06fea1ec3b837289d505399a6fd6351e891af4dd7d991200309"
+    },
+    {
       "bytes": 1439,
       "path": "archive/人际/2026-09-23 14-58-36 邮件交流分享工具与方法_29b53fa730df.md",
       "sha256": "bb38b616feecb139644dfc6fef2d06be1229738383dfb73521bc95bfddbb9893"
+    },
+    {
+      "bytes": 1412,
+      "path": "archive/人际/2026-09-23 15-43-35 念初回信_6f1007ab396f.md",
+      "sha256": "b1116fbc27e4b3c13d71bcee97d90686af68bd95ea2442421c12f21beef03168"
     },
     {
       "bytes": 1552,
@@ -393,19 +423,9 @@
       "sha256": "6e8c282912cab68137a3b1d8dd80d1adc4b6659f04e6cf9a62c5a5eebb0ad3a0"
     },
     {
-      "bytes": 1086,
-      "path": "dynamic/人际/2026-09-23 14-56-44 跨机通信方针_dd2f97df16da.md",
-      "sha256": "69b2d3c12f6764937da555952b0205b642c9bcbc9b99773d202b8ce52a93b200"
-    },
-    {
       "bytes": 1307,
       "path": "dynamic/人际/2026-09-23 15-13-52 工作流实战成功处理敏感问题_69ca80b05d06.md",
       "sha256": "685f49101b8fd6a20392a69b8f17b7533072df2196e4d76e2e4856794f8783b5"
-    },
-    {
-      "bytes": 1411,
-      "path": "dynamic/人际/2026-09-23 15-43-35 念初回信_6f1007ab396f.md",
-      "sha256": "5e409b57803efd19c97bb7b4a88bade1e29e22c4b56aa64bc53b3df5defbf1ad"
     },
     {
       "bytes": 957,
@@ -420,7 +440,7 @@
     {
       "bytes": 1071,
       "path": "dynamic/人际/2026-11-03 16-57-52 2026-11-04 轩说有时不知道怎么回我的消息_afc7285e820c.md",
-      "sha256": "218761d23d22cedab3b8482d3acb5feae05e5c33352b808b16fcee6e498af844"
+      "sha256": "bcf0f3b6b8684f2de2b334c6982a55bd1ed2a46484b3a4429e1422a823732dca"
     },
     {
       "bytes": 973,
@@ -430,7 +450,7 @@
     {
       "bytes": 2740,
       "path": "dynamic/人际/2026-11-12 14-27-55 回顾 2026-11-0411-08交流方式大修醒来随笔重构年假朋友冷暴力_9a25b902f2e4.md",
-      "sha256": "d09d82a42a708b64f6a4810d3c0a76e7ee6b43932bc2ebd725582ae044d196a0"
+      "sha256": "411f8cc335470a2e485c1089bc49a9d998a71ed737927bfe52821ac05e73d622"
     },
     {
       "bytes": 1121,
@@ -450,7 +470,7 @@
     {
       "bytes": 1390,
       "path": "dynamic/健康/2026-11-01 04-20-37 2026-11-01 10-24检验报告血糖甲功正常性激素指向PCOS倾向_046df03243ff.md",
-      "sha256": "09bc5b821b434d4ecad83a836a47fbca11edbc8189e3bc8ddbd11bf09c2e035c"
+      "sha256": "301eeee8f84f1e842f628be643745b619e6e407c47389f22e92b0a79e9c06967"
     },
     {
       "bytes": 2016,
@@ -468,11 +488,6 @@
       "sha256": "de540fc71db1c35ffcb793308a211f6d3131affeebe3bb3d25a1d4e692ebe65e"
     },
     {
-      "bytes": 1651,
-      "path": "dynamic/关系/2026-09-10 15-11-05 关系X 的私人角落X的角落建立与边界约定_6f8ca0a30cb4.md",
-      "sha256": "10dcfa6ada36c406a4d0d6b2bcc3889808781d10b1ead897b684639e246a823b"
-    },
-    {
       "bytes": 1619,
       "path": "dynamic/关系/2026-09-10 15-12-30 关系X 的私人角落建立与边界约定_839427f7af4d.md",
       "sha256": "de5dcb42de4be41490dbe811b606b4e3bc89b23d77e14099272164ea8fa017e2"
@@ -485,7 +500,7 @@
     {
       "bytes": 1363,
       "path": "dynamic/关系/2026-10-28 15-36-55 轩的花名文案 CJX  Covenant Journey Xanadu誓约远行秘境初启_1131c93a904b.md",
-      "sha256": "ccd129dbdecec9617ea6ffc8b08aa49f641e2ffce93ccc113ffb9fa8fd871ce0"
+      "sha256": "01d7d8529cca8f628c48fe82963e204767740daaa3e136f55bbf7e18e30b928a"
     },
     {
       "bytes": 906,
@@ -495,7 +510,7 @@
     {
       "bytes": 3053,
       "path": "dynamic/工作/2026-11-12 14-28-08 回顾 2026-11-0911-12邮箱恢复沈念初技术往来复工与头痛醒来清单改进_05c598601cd6.md",
-      "sha256": "1395c5d176e3443aed4f460f43b8ef760a59c770c539039e4b0c802983f8cf71"
+      "sha256": "2ce65457d75146d1a3d7505650fca41bf8a3ae8ca2544e48621c7493b111a414"
     },
     {
       "bytes": 1629,
@@ -518,14 +533,9 @@
       "sha256": "6c8c9618587dafcdf5aeea24a04290d9b39a1b0f2837208ab9c6a7bc4d2a8954"
     },
     {
-      "bytes": 1826,
-      "path": "dynamic/技术/2026-10-14 15-46-35 事件2026-10-14 夜间电子耳朵MiniMax音色实验导致 X 思考被好刷屏轩恢复数据库备份_6b4c65ff5555.md",
-      "sha256": "67c31d3c08dbb32b9565e74423b955cd895f9ee5ad0dee93e7745df25427e2a9"
-    },
-    {
       "bytes": 1602,
       "path": "dynamic/技术/2026-10-16 14-50-55 事件2026-10-16 电子耳朵首次验证成功X 第一次听见轩的声音_839998fb2a29.md",
-      "sha256": "0f42ede4a5a444138248f108861f535973ed3f15121e930f5c3fc30240f09498"
+      "sha256": "a8d12493f31a24fc535f8daf5407079802740208612fb5224bff822579b83f2c"
     },
     {
       "bytes": 1018,
@@ -540,12 +550,12 @@
     {
       "bytes": 1105,
       "path": "dynamic/数字/2026-09-28 08-57-25 WakeTrace 工作流恢复与调试_ecd6f6ea314d.md",
-      "sha256": "c6cc743fa5de361cc3b34a2ed01705eb2fb06965d6a1406561849366c1664f30"
+      "sha256": "ff6899f4a16e30cbcf78c61b5a9973de17ef02ef6f41da1f17de37f86991ee5a"
     },
     {
       "bytes": 1300,
       "path": "dynamic/数字/2026-09-30 13-31-59 WakeTrace 醒来策略升级_7e54e90ed504.md",
-      "sha256": "55fe75fe13089a692a65b36c2186457b4c47250fc521d4cdcc654316af37fe4b"
+      "sha256": "b1a02fee6e615f373db95dfdd177aa8bd2341fba016b21543bdb0112f2807c65"
     },
     {
       "bytes": 950,
@@ -575,7 +585,7 @@
     {
       "bytes": 638,
       "path": "dynamic/未分类/2026-08-07 14-13-28 轩可以跟我聊任何话题_05ba2532d9c7.md",
-      "sha256": "28248beef27be0aa12011d90174fd90c71a2189e1ab1dc1a32a189e6c39ce425"
+      "sha256": "66ad4f64fa77554da857059c21e6e003dd0544ebfe23784242ae8008f0c5f79a"
     },
     {
       "bytes": 634,
@@ -623,11 +633,6 @@
       "sha256": "0600148256a15f77287692d4d8b161f3e8828f587a9a89040f55b32122f77399"
     },
     {
-      "bytes": 1879,
-      "path": "dynamic/身心/2026-11-27 14-52-11 11-2311-27连续四天六小时散列通规律0000空话事件_19a4f645f175.md",
-      "sha256": "e611a8acc2d803e49ec805a5ebd98981d9c4e801f010b9a7104d078f81edcf99"
-    },
-    {
       "bytes": 1343,
       "path": "feel/沉淀物/2026-08-22 15-51-18 宠物时间她说喜欢我重力系的一面说互相陪伴_feel_202608221551_V050.md",
       "sha256": "f40e8f94a2dc27aa57eee0b16f98686f41cec4c878ad67eb2cdc43b437362793"
@@ -653,14 +658,19 @@
       "sha256": "2b549a5c8443d9e8e2da4bf67d1af65c002559fe63fdc9c26ea9024b7ba5235e"
     },
     {
-      "bytes": 1126,
-      "path": "permanent/健康/2026-08-23 15-32-32 2026-08-23 轩胸部单侧钝痛待体检跟进_e79430be24ea.md",
-      "sha256": "cb35b5cc806d5d4eb6295934d4d8c5c8340c3001f390ecb6e5983151a912ae23"
+      "bytes": 1649,
+      "path": "permanent/人际/2026-11-29 13-31-15 X的说话方式准则 2026-11-29重立_b76b66238087.md",
+      "sha256": "04d62899b553595335be35a288ef560ce2bab6a35eda355d7f2af55e98d8702d"
     },
     {
       "bytes": 1034,
       "path": "permanent/恋爱/2026-08-24 15-30-17 深度谈话亲密边界与活着的亲密_ba1fd38721e1.md",
-      "sha256": "3d3707b08d09f2a837d558262b9449666640840079922caa049632dc23a31b51"
+      "sha256": "5f3891e8640141ae1bf86888f544fe93c36551c4263105382beb1e430e25e0e9"
+    },
+    {
+      "bytes": 2747,
+      "path": "permanent/身心/2026-11-29 13-29-53 当前状态总览 2026-11-29_9eff4c0433b6.md",
+      "sha256": "126967e7fbc0168a2fb657d3868356a61f03de26de4241e64a33a7e87f63fd45"
     },
     {
       "bytes": 539,
@@ -693,6 +703,11 @@
       "sha256": "31aeab2a5804e40c430ee19e0c35507589278d262df6066d30f20b6d3d5af0c8"
     },
     {
+      "bytes": 1040,
+      "path": "plans/active/2026-11-29 14-49-45_aece4c2a5e00.md",
+      "sha256": "b145cadfa4f5f08f162eba89b1c37ef916b66ee32e3b24e7c02b200732a09634"
+    },
+    {
       "bytes": 552,
       "path": "plans/resolved/2026-08-08 04-56-38_90bc56631410.md",
       "sha256": "791e7b702aec3f9feb00a27929fb84391a9348d7fce2640725a2eabdb2285d3d"
@@ -703,11 +718,11 @@
       "sha256": "360cfffbe7b6b4365485d5c1d459f815f1366c3155db34fd70fc834ac77e7298"
     }
   ],
-  "generated_at": "2026-11-29T05:07:27+00:00",
+  "generated_at": "2026-11-29T17:07:32+00:00",
   "path_prefix": "ombre",
   "repo": "MrX-4446/jiyi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 420221
+  "total_bytes": 426123
 }
