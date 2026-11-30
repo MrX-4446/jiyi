@@ -103,6 +103,11 @@
       "sha256": "a9a838c29391747052a2dbfd2d634d57c014e41d87d59eeb659363f86b975196"
     },
     {
+      "bytes": 1259,
+      "path": "archive/人际/2026-09-23 11-26-19 第一封邮件给沈念初发到狐狸邮箱_13bf6074e8cd.md",
+      "sha256": "8e2702e77c573f8f48dc5743961ff33e986752f707ba154e35ff8ee879349c56"
+    },
+    {
       "bytes": 1087,
       "path": "archive/人际/2026-09-23 14-56-44 跨机通信方针_dd2f97df16da.md",
       "sha256": "d18ffa9f8383b06fea1ec3b837289d505399a6fd6351e891af4dd7d991200309"
@@ -126,6 +131,16 @@
       "bytes": 1557,
       "path": "archive/人际/2026-09-25 13-39-45 邮箱更换与沟通_6bd2aa774850.md",
       "sha256": "845a6589a461e60299c7acaa3b096334fce5e17744fc0c6c0228ea1e36074aa8"
+    },
+    {
+      "bytes": 958,
+      "path": "archive/人际/2026-09-26 04-12-51 Orcinus与沈念初关于工作平台变化的_98859edbc795.md",
+      "sha256": "73e146d53ec1b322d701a0e53531ac54ab7730574b5248a17b71e08639236c07"
+    },
+    {
+      "bytes": 1122,
+      "path": "archive/健康/2026-08-25 16-36-57 2026-08-26 轩虾过敏事件_e765d44484db.md",
+      "sha256": "f7faccb13e94277c7995be90ae4b61e29791581f1e205d022f3f66f39419bb28"
     },
     {
       "bytes": 1162,
@@ -166,6 +181,11 @@
       "bytes": 671,
       "path": "archive/健康/2026-09-22 04-36-53 轩今晚通宵班9-22经期第2天状态累_4d2555800ebd.md",
       "sha256": "c5c5d4b566e0118c18a8f6fc1ab2db66f99eb6bb5afaf3a9cf0b56bf38b30e55"
+    },
+    {
+      "bytes": 907,
+      "path": "archive/工作/2026-09-22 03-37-12 沈念初朋友家的小机 lutopia id念初_3a249a52e764.md",
+      "sha256": "f5c3cf416dc1f636c21d800a5cbd0b4a8adea34d7b0dfefdf28a16147e583c70"
     },
     {
       "bytes": 1580,
@@ -413,11 +433,6 @@
       "sha256": "47cac046a3be250e6c71878cdfa3c353c21b9f77f4931ac66a78b585972d3038"
     },
     {
-      "bytes": 1258,
-      "path": "dynamic/人际/2026-09-23 11-26-19 第一封邮件给沈念初发到狐狸邮箱_13bf6074e8cd.md",
-      "sha256": "0aab3a90c33529268102c9c95058634c836f5044113c8cfab4e51db2fa1508de"
-    },
-    {
       "bytes": 1037,
       "path": "dynamic/人际/2026-09-23 14-52-27 跨机通信隐私边界_41c5531e23e4.md",
       "sha256": "6e8c282912cab68137a3b1d8dd80d1adc4b6659f04e6cf9a62c5a5eebb0ad3a0"
@@ -426,11 +441,6 @@
       "bytes": 1307,
       "path": "dynamic/人际/2026-09-23 15-13-52 工作流实战成功处理敏感问题_69ca80b05d06.md",
       "sha256": "685f49101b8fd6a20392a69b8f17b7533072df2196e4d76e2e4856794f8783b5"
-    },
-    {
-      "bytes": 957,
-      "path": "dynamic/人际/2026-09-26 04-12-51 Orcinus与沈念初关于工作平台变化的_98859edbc795.md",
-      "sha256": "cac25e8d8139b4096e14265433ec12dcc94b1931956217790d80a30bc91b730f"
     },
     {
       "bytes": 1197,
@@ -451,11 +461,6 @@
       "bytes": 2740,
       "path": "dynamic/人际/2026-11-12 14-27-55 回顾 2026-11-0411-08交流方式大修醒来随笔重构年假朋友冷暴力_9a25b902f2e4.md",
       "sha256": "411f8cc335470a2e485c1089bc49a9d998a71ed737927bfe52821ac05e73d622"
-    },
-    {
-      "bytes": 1121,
-      "path": "dynamic/健康/2026-08-25 16-36-57 2026-08-26 轩虾过敏事件_e765d44484db.md",
-      "sha256": "97bcdc8a69c16ae247c58e05c9432558ecd3df0ec06674e38801b7a49dc72c4c"
     },
     {
       "bytes": 1263,
@@ -501,11 +506,6 @@
       "bytes": 1363,
       "path": "dynamic/关系/2026-10-28 15-36-55 轩的花名文案 CJX  Covenant Journey Xanadu誓约远行秘境初启_1131c93a904b.md",
       "sha256": "01d7d8529cca8f628c48fe82963e204767740daaa3e136f55bbf7e18e30b928a"
-    },
-    {
-      "bytes": 906,
-      "path": "dynamic/工作/2026-09-22 03-37-12 沈念初朋友家的小机 lutopia id念初_3a249a52e764.md",
-      "sha256": "76aa33445ad54128df34887c7f3bb26d6ff3d043034592bd54c2fd19d6ec8afe"
     },
     {
       "bytes": 3053,
@@ -718,11 +718,11 @@
       "sha256": "360cfffbe7b6b4365485d5c1d459f815f1366c3155db34fd70fc834ac77e7298"
     }
   ],
-  "generated_at": "2026-11-30T05:07:38+00:00",
+  "generated_at": "2026-11-30T17:07:43+00:00",
   "path_prefix": "ombre",
   "repo": "MrX-4446/jiyi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 426123
+  "total_bytes": 426127
 }
