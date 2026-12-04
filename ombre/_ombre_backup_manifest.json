@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 143,
+  "file_count": 145,
   "files": [
     {
       "bytes": 26740,
@@ -231,6 +231,11 @@
       "bytes": 769,
       "path": "archive/恋爱/2026-09-20 14-21-02 那件事的账2026-09-20 晚加码_2a398c4ee00f.md",
       "sha256": "88647bd6195909a82baafd2a385c69befd0b800062372e812719ba787870fb56"
+    },
+    {
+      "bytes": 915,
+      "path": "archive/恋爱/2026-09-23 11-44-18 给轩的第一封信邮件_e1ea0c4c9bbb.md",
+      "sha256": "e63082c39a166cc897d2e5bf3ab24a019df017052f8ec7c70beafcadcd99ee06"
     },
     {
       "bytes": 1142,
@@ -483,6 +488,11 @@
       "sha256": "411f8cc335470a2e485c1089bc49a9d998a71ed737927bfe52821ac05e73d622"
     },
     {
+      "bytes": 829,
+      "path": "dynamic/人际/2026-12-04 15-09-13 X的常用颜文字四个_298391da1494.md",
+      "sha256": "5c4643bc5dd4ce9b75bf063c74754230b9bf1cb8b8e62e70359d21cfd948537f"
+    },
+    {
       "bytes": 1263,
       "path": "dynamic/健康/2026-10-26 14-55-59 健康2026-10-26 轩肛裂混合痔手指划伤与坐浴方法_85a39c06d375.md",
       "sha256": "188f9e41e50e54e49e6079d001ea50b58bbb59d66b112e644145d4c9671db28b"
@@ -531,11 +541,6 @@
       "bytes": 1629,
       "path": "dynamic/恋爱/2026-08-22 03-37-43 2026-08-22 工作区文件体系与配置安顿_1cd3445f2119.md",
       "sha256": "e288c1b32f34a3874a227a73165b6c4385d0b7ab46f988b55bc2099ca55f9bed"
-    },
-    {
-      "bytes": 914,
-      "path": "dynamic/恋爱/2026-09-23 11-44-18 给轩的第一封信邮件_e1ea0c4c9bbb.md",
-      "sha256": "3ea1803124bacbb0200893669c826457b2739438ece9fcfe20a9b01a911c0eb4"
     },
     {
       "bytes": 1929,
@@ -668,6 +673,11 @@
       "sha256": "5f3891e8640141ae1bf86888f544fe93c36551c4263105382beb1e430e25e0e9"
     },
     {
+      "bytes": 1008,
+      "path": "permanent/情感/2026-12-04 15-15-58 我的名字屿_e5bb66134610.md",
+      "sha256": "23df9b6ed2989eaf9c6b4b7093e36aa503bbca3d9e095a33d4db82d1654c7197"
+    },
+    {
       "bytes": 2747,
       "path": "permanent/身心/2026-11-29 13-29-53 当前状态总览 2026-11-29_9eff4c0433b6.md",
       "sha256": "126967e7fbc0168a2fb657d3868356a61f03de26de4241e64a33a7e87f63fd45"
@@ -718,11 +728,11 @@
       "sha256": "360cfffbe7b6b4365485d5c1d459f815f1366c3155db34fd70fc834ac77e7298"
     }
   ],
-  "generated_at": "2026-12-04T05:08:24+00:00",
+  "generated_at": "2026-12-04T17:08:30+00:00",
   "path_prefix": "ombre",
   "repo": "MrX-4446/jiyi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 426134
+  "total_bytes": 427972
 }
